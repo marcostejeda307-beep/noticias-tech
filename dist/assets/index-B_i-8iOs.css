@@ -1,0 +1,1 @@
+body{color:#f4f4f4;background-color:#121212;font-family:Segoe UI,sans-serif}.news-card{background-color:#1e1e1e;border:1px solid #fc0;height:100%;transition:transform .3s,box-shadow .3s}.news-card:hover{transform:translateY(-10px);box-shadow:0 10px 20px #ffcc004d}.card-img-top{object-fit:cover;border-bottom:1px solid #fc0;height:200px}.text-warning{color:#fc0!important}
